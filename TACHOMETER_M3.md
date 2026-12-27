@@ -146,7 +146,7 @@ The eco gauge and the oil gauge do not sit in the same place. On the [dial pictu
 | Eco gauge + Arduino ([oil temp project](../E30_OilTempClusterGauge/README.md)) | Works now, turns the right way | Needle too long and too high for the M3 dial |
 | Water gauge, one coil reversed inside | Right shaft place possible, same sensor type, no Arduino | Must be opened. Not tried. |
 | Water gauge, both coils on 4 wires + Arduino | Direction and scale set in software | Must be opened. Not tried. |
-| [X27.168](alternatives/X27.168.md) + Arduino | Turns both ways, right shaft place possible | Needle must fit the shaft. Not tried. |
+| X27.168 stepper motor + Arduino | Turns both ways, right shaft place possible | Needle must fit the shaft. Not tried. |
 
 M3 dial with the eco gauge: the angles are different, because the shaft is higher. Calculated, counted from the 50 mark:
 

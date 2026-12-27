@@ -1,6 +1,10 @@
 # BMW E30 Cluster - Documentation
 
-Pinouts, circuits and gauges of the BMW E30 instrument cluster.
+Pinouts, circuits and gauges of the BMW E30 instrument cluster (Based on Late Model).
+
+**[Open the interactive map](https://drozdowsky.github.io/E30_Cluster_Map/interactive/)** - click a pin and see where its track goes.
+
+[![Interactive map of the main board](interactive/screenshot.jpg)](https://drozdowsky.github.io/E30_Cluster_Map/interactive/)
 
 ## How it fits together
 
@@ -32,10 +36,8 @@ Most connections are traced on photos. Check with a multimeter before you connec
   - `tachometer_m3/` - M3 tachometer with oil temp gauge
     - `gauge_face_flat.png` - clean picture of both dials, real size at 600 dpi
   - `water_temp_gauge/` - water temp gauge
-- [interactive/](interactive/index.html) - clickable map of the main board, open it in a browser
-- [alternatives/](alternatives/README.md)
+- [interactive/](interactive/index.html) - the interactive map, one HTML file, works offline too
 
 ## Related
 
 - [BMW-E30-Gauge-Cluster-Late-Model](https://github.com/Ansel84/BMW-E30-Gauge-Cluster-Late-Model) - KiCad schematics of a late main board and SI board, by Reagan Ansel
-- [E30_OilTempClusterGauge](../E30_OilTempClusterGauge/README.md) - eco gauge used as an oil temp gauge, driven by an Arduino
